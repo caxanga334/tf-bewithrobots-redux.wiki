@@ -10,3 +10,4 @@
 
 * [SteamWorks](https://forums.alliedmods.net/showthread.php?t=229556): Changes the game description to **Be With Robots Redux**
 * [Stripper](http://www.bailopan.net/stripper/snapshots/1.2/): Adds needed entities for Spy and Engineer teleport. **(Recommended)**
+* [MvM Visible Max Players](https://forums.alliedmods.net/showpost.php?p=1819270): Allows you to set 10 visible max players on the server. **(Recommended)**
