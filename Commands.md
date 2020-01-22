@@ -1,0 +1,41 @@
+# Player Commands
+
+**sm_joinred**: Joins RED team.
+
+**sm_joinblue**,**sm_joinblu**,**sm_bwr**,**sm_bewithrobots**: Joins BLU (Robot) team.
+
+**sm_rc**,**sm_robotclass**: Change your robot (random).
+
+**sm_robotinfo**: Prints information about a specific robot.
+
+_Usage_: sm_robotinfo [class] [type: 0 - normal | 1 - giant] [variant]
+
+**sm_setrobot**: Sets your robot.
+
+_Usage_: sm_setrobot [class] [type: 0 - normal | 1 - giant] [variant]
+
+This command has a usage cooldown set by the convar **sm_bwrr_force_delay**.
+
+**sm_bwrr_players**: List players in the server and their team.
+
+# Admin Commands
+
+**sm_bwrr_debug**: Prints some debug information.
+
+Default Access Level: Root (z)
+
+**sm_bwrr_forcebot**: Forces a specific robot on a player.
+
+_Usage_: sm_bwrr_forcebot [target] [class] [type: 0 normal | 1 giant] [variant id]
+
+Default Access Level: Root (z)
+
+**sm_bwrr_move**: Move players to a specific team.
+
+_Usage_: sm_bwrr_move [target] [team: 1 - Spectator, 2 - Red, 3 - Blue]
+
+Default Access Level: Ban (d)
+
+# Notes
+
+**Valid Classes**: scout,soldier,pyro,demoman,heavy,engineer,medic,sniper,spy
