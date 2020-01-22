@@ -111,3 +111,7 @@
 ## Spy
 
 * 0: Giant Spy
+
+# Shared
+
+* -1: Own Loadout
