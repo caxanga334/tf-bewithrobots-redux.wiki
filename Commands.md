@@ -6,6 +6,8 @@
 
 **sm_rc**,**sm_robotclass**: Change your robot (random).
 
+This command can only be used inside spawn.
+
 **sm_robotinfo**: Prints information about a specific robot.
 
 _Usage_: sm_robotinfo [class] [type: 0 - normal | 1 - giant] [variant]
@@ -15,6 +17,12 @@ _Usage_: sm_robotinfo [class] [type: 0 - normal | 1 - giant] [variant]
 _Usage_: sm_setrobot [class] [type: 0 - normal | 1 - giant] [variant]
 
 This command has a usage cooldown set by the convar **sm_bwrr_force_delay**.
+
+Wave and player count restrictions are applied to this command. You can't spawn as a robot that doesn't exist the current wave.
+
+You also can't spawn as a giant if there aren't enough players on RED team.
+
+This command can only be used inside spawn.
 
 **sm_bwrr_players**: List players in the server and their team.
 
