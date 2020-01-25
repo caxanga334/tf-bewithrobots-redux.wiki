@@ -26,6 +26,8 @@ This command can only be used inside spawn.
 
 **sm_bwrr_players**: List players in the server and their team.
 
+**sm_waveinfo**: Shows which classes are available for the current wave.
+
 # Admin Commands
 
 **sm_bwrr_debug**: Prints some debug information.
