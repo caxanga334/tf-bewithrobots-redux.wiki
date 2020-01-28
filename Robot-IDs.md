@@ -38,6 +38,10 @@
 
 * 0: Standard Heavy
 * 1: Heavyweight Champ
+* 2: Heater Heavy
+* 3: Shotgun Heavy
+* 4: Steel Gauntlet Pusher
+* 5: Stun Heavy
 
 ## Engineer
 
