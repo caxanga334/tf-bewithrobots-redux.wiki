@@ -16,6 +16,8 @@ _Usage_: sm_robotinfo [class] [type: 0 - normal | 1 - giant] [variant]
 
 _Usage_: sm_setrobot [class] [type: 0 - normal | 1 - giant] [variant]
 
+**sm_robotmenu**,**sm_rm**: Opens a menu to select a specific robot.
+
 This command has a usage cooldown set by the convar **sm_bwrr_force_delay**.
 
 Wave and player count restrictions are applied to this command. You can't spawn as a robot that doesn't exist the current wave.
