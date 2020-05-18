@@ -1,3 +1,5 @@
+Since version 0.1.0, the plugin load robots from a config file. The robot ID depends on the order they are placed on that file.
+
 # Normal Robots
 
 ## Scout
