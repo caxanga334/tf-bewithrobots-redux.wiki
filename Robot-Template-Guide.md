@@ -1,0 +1,116 @@
+# How to add robots to BWRR
+
+Robots are stored in config files inside **addons\sourcemod\configs\bwrr**. There are two files, one for normal robots and other for giant robots.
+
+The config file format is:
+
+```
+"RobotTemplate"
+{
+	"class"
+	{
+		"N"
+		{
+			"name" "Robot Display Name"
+			"robotattributes" "Robot Attributes"
+			"health" "Robot Health"
+			"type" "Robot Type"
+			"playerattributes"
+			{
+				"tf2 attribute" "value"
+			}
+			"weapontype"
+			{
+				"classname" "weapon classname"
+				"index" "item definition index"
+				"attributes"
+				{
+					"tf2 attribute" "value"
+				}
+			}
+		}
+	}
+}
+```
+
+## Parameters
+
+**class**
+
+`scout, sniper, soldier, demoman, medic, heavy, pyro, spy, engineer`
+
+**type**
+
+Type is not used by giants.
+
+```
+0 - Normal
+1 - Small
+2 - Big
+```
+
+**robotattributes**
+
+Special plugin attributes, must be separated by comma.
+
+Valid attributes:
+* alwayscrits - All attacks are critical hits
+* fullcharge - Spawns with full charge (soldier banner, medic ubercharge)
+* infinitecloak - Spies never run out of cloak.
+* autodisguise - Spies will be automatically disguised as a random RED player.
+* alwaysminicrits - All attacks are mini crits.
+* teleporttohint - Engineers will spawn by teleporting into a sentry nest location.
+* nobomb - Prevents picking up the bomb.
+* noteleexit - Prevents engineers from building teleporters.
+
+**weapontype**
+
+Valid Weapons: `primaryweapon, secondaryweapon, meleeweapon, pda1weapon, pda2weapon, pda3weapon`
+
+## Adding TF2 attributes to player and weapons
+
+Attributes can be added to both players and weapons. [Attribute list](https://wiki.teamfortress.com/wiki/List_of_item_attributes).
+
+The **playerattributes** contains a list of attributes to be added to the player. 
+
+Example:
+
+```
+"playerattributes"
+{
+	"move speed bonus" "1.2"
+}
+```
+
+The **attributes** contains a list of attributes to be added to the weapon.
+
+Example:
+
+```
+"primaryweapon"
+{
+	"classname" "tf_weapon_rocketlauncher"
+	"index" "18"
+	"attributes"
+	{
+		"damage bonus" "0.85"
+	}
+}
+"secondaryweapon"
+{
+	"classname" "tf_weapon_buff_item"
+	"index" "354"
+	"attributes"
+	{
+		"increase buff duration" "1.5"
+	}
+}
+```
+
+## Weapons
+
+**classname** is the weapon entity's classname
+
+**index** is the item definition index of that weapon.
+
+You can find a list of weapon classname and index [here](https://wiki.alliedmods.net/Team_Fortress_2_Item_Definition_Indexes).
