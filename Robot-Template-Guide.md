@@ -15,6 +15,7 @@ The config file format is:
 			"robotattributes" "Robot Attributes"
 			"health" "Robot Health"
 			"type" "Robot Type"
+			"scale" "Robot Size Scale"
 			"playerattributes"
 			{
 				"tf2 attribute" "value"
@@ -48,6 +49,10 @@ Type is not used by giants.
 1 - Small
 2 - Big
 ```
+
+**scale**
+
+Overrides the robot size scale. If scale is not set, the robot will use the default scale of it's type.
 
 **robotattributes**
 
