@@ -54,6 +54,8 @@ Type is not used by giants.
 
 Overrides the robot size scale. If scale is not set, the robot will use the default scale of it's type.
 
+Minimum: 0.3 || Maximum: 2.0
+
 **robotattributes**
 
 Special plugin attributes, must be separated by comma.
