@@ -16,6 +16,7 @@ The config file format is:
 			"health" "Robot Health"
 			"type" "Robot Type"
 			"scale" "Robot Size Scale"
+			"description" "Robot Description"
 			"playerattributes"
 			{
 				"tf2 attribute" "value"
@@ -39,6 +40,14 @@ The config file format is:
 **class**
 
 `scout, sniper, soldier, demoman, medic, heavy, pyro, spy, engineer`
+
+**name**
+
+The robot display name, displayed on the robot menu and on chat when players spawns.
+
+**description**
+
+The robot description, printed to chat when players spawns.
 
 **type**
 
