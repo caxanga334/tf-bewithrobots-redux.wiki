@@ -1,0 +1,136 @@
+# Convars
+
+* **sm_bwrr_minred**
+
+Defines the minimum amount of players that must be on the RED team in order to join BLU (robot) team. Players in unassigned or spectator teams are ignored.
+
+Default value: 5
+
+Min: 0 - Max: 10
+
+* **sm_bwrr_minred_inprog**
+
+Defines the minimum amount of players that must be on the RED team in order to join BLU team **while the wave is in progress**.
+
+Default value: 7
+
+Min: 0 - Max: 10
+
+* **sm_bwrr_giantchance**
+
+Defines the chance of spawning as a giant robot if applicable. The value is percentage so if this is set to 60, the chance of spawning as a giant will be 60%.
+
+Default Value: 30
+
+Min: 0 - Max: 100
+
+Setting this to 0 will disable giant robots.
+
+* **sm_bwrr_giantminred**
+
+Defines the minimum amount of players that must be on the RED team in order to humans players on the BLU team be able to spawn as a giant robot.
+
+Default Value: 5
+
+Min: 0 - Max: 100
+
+* **sm_bwrr_maxblu**
+
+Defines the maximum amount of players that are allowed to join BLU team.
+
+Default Value: 4
+
+Min: 1 - Max: 5
+
+* **sm_bwrr_autoteambalance**
+
+Should the plugin automatically moves players from BLU to RED if the number of RED players drops below the minimum allowed?
+
+Default Value: 1
+
+Min: 0 - Max: 1
+
+* **sm_bwrr_smallmap**
+
+Restricts the size of human robots. Enable this if players are getting stuck in the ceiling of the map. This isn't needed for official maps and most community maps, some conversion maps like mvm_2fort needs this.
+
+Default Value: 0
+
+Min: 0 - Max: 1
+
+* **sm_bwrr_sentry_buster_delay**
+
+Delay in seconds between human sentry buster spawns.
+
+Default Value: 95
+
+Min: 30 - Max: 1200
+
+* **sm_bwrr_sentry_buster_minkills**
+
+Minimum kills any RED sentry gun must have to enable sentry buster spawning.
+
+Default Value: 15
+
+Min: 5 - Max: 50
+
+* **sm_bwrr_blu_respawn_time**
+
+Defines the **maximum** respawn time for human players on the BLU team.
+
+Default Value: 15
+
+Min: 5 - Max: 30
+
+* **sm_bwrr_force_delay**
+
+Delay in seconds between _sm_robotmenu_ usage.
+
+Default Value: 100
+
+Min: 0 - Max: 600
+
+* **sm_bwrr_force_giant_delay**
+
+Addition delay added if the _sm_robotmenu_ is used to spawn as a giant.
+
+Default Value: 50
+
+Min: 0 - Max: 300
+
+* **sm_bwrr_botnormal_file**
+
+Defines the file to load the normal robots template from. The file must be in this directory: **addons/sourcemod/configs/bwrr**
+
+Default Value: robots_normal.cfg
+
+* **sm_bwrr_botgiant_file**
+
+Defines the file to load the giant robots template from. The file must be in this directory: **addons/sourcemod/configs/bwrr**
+
+Default Value: robots_giant.cfg
+
+* **sm_bwrr_limit_classes**
+
+Enable/Disable class restriction on BLU team. **This prevents human players from spawning as a class that is not present in the current wave**.
+
+Default Value: 1
+
+Min: 0 - Max: 1
+
+
+***
+
+# Overrides
+
+* **bwrr_joinblue**
+
+Players with access to this override will be able to join BLU team.
+
+Default Access: Public
+
+* **bwrr_sentrybuster**
+
+Players with access to this override will be able to spawn as a sentry buster.
+
+Default Access: Public
