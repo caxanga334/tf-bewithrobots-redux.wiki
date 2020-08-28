@@ -84,17 +84,17 @@ Min: 5 - Max: 30
 
 * **sm_bwrr_force_delay**
 
-Delay in seconds between _sm_robotmenu_ usage.
+Base delay for _sm_robotmenu_ usage when spawning as a normal robot.
 
-Default Value: 100
+Default Value: 30
 
 Min: 0 - Max: 600
 
 * **sm_bwrr_force_giant_delay**
 
-Addition delay added if the _sm_robotmenu_ is used to spawn as a giant.
+Base delay for _sm_robotmenu_ usage when spawning as a giant robot.
 
-Default Value: 50
+Default Value: 60
 
 Min: 0 - Max: 300
 
