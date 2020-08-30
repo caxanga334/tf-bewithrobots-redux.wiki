@@ -13,6 +13,7 @@ The config file format is:
 		{
 			"name" "Robot Display Name"
 			"robotattributes" "Robot Attributes"
+			"cooldown" "sm_robotmenu Cooldown"
 			"health" "Robot Health"
 			"type" "Robot Type"
 			"scale" "Robot Size Scale"
@@ -64,6 +65,10 @@ Type is not used by giants.
 Overrides the robot size scale. If scale is not set, the robot will use the default scale of it's type.
 
 Minimum: 0.3 || Maximum: 2.0
+
+**cooldown**
+
+Cooldown in seconds for using sm_robotmenu again when spawning as this robot.
 
 **robotattributes**
 
