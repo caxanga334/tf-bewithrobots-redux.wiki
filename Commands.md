@@ -32,6 +32,8 @@ This command can only be used inside spawn.
 
 **sm_waveinfo**: Shows which classes are available for the current wave.
 
+**sm_bossinfo**: Shows information about the current boss.
+
 # Admin Commands
 
 **sm_bwrr_debug**: Prints some debug information.
