@@ -134,3 +134,15 @@ Default Access: Public
 Players with access to this override will be able to spawn as a sentry buster.
 
 Default Access: Public
+
+* **bwrr_ownloadout**
+
+Players with access to this override can spawn as a robot with their own loadout.
+
+Default Access: Public
+
+* **bwrr_boss**
+
+Players with access to this override can spawn as a boss robot.
+
+Default Access: Public
