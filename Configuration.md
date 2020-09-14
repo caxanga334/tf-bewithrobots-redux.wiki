@@ -32,6 +32,14 @@ Defines the minimum amount of players that must be on the RED team in order to h
 
 Default Value: 5
 
+Min: 0 - Max: 8
+
+* **sm_bwrr_gatebot_chance**
+
+Defines the chance to spawn as a gatebot on supported map. 0 = Disabled.
+
+Default Value: 25
+
 Min: 0 - Max: 100
 
 * **sm_bwrr_maxblu**
@@ -50,13 +58,11 @@ Default Value: 1
 
 Min: 0 - Max: 1
 
-* **sm_bwrr_smallmap**
+* ~**sm_bwrr_smallmap**~
 
-Restricts the size of human robots. Enable this if players are getting stuck in the ceiling of the map. This isn't needed for official maps and most community maps, some conversion maps like mvm_2fort needs this.
+~Restricts the size of human robots. Enable this if players are getting stuck in the ceiling of the map. This isn't needed for official maps and most community maps, some conversion maps like mvm_2fort needs this.~
 
-Default Value: 0
-
-Min: 0 - Max: 1
+Removed in [9a67529](https://github.com/caxanga334/tf-bewithrobots-redux/commit/9a67529368971b4a5007f5c8fa18cc8a06430319)
 
 * **sm_bwrr_sentry_buster_delay**
 
@@ -144,5 +150,11 @@ Default Access: Public
 * **bwrr_boss**
 
 Players with access to this override can spawn as a boss robot.
+
+Default Access: Public
+
+* **bwrr_gatebot**
+
+Players with access to this override can spawn as a gatebot.
 
 Default Access: Public
