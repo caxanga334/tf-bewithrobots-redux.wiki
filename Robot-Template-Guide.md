@@ -83,6 +83,8 @@ Valid attributes:
 * teleporttohint - Engineers will spawn by teleporting into a sentry nest location.
 * nobomb - Prevents picking up the bomb.
 * noteleexit - Prevents engineers from building teleporters.
+* holdfirefullreload - Blocks attack until weapon is fully loaded.
+* alwaysfire - Always fire weapons, forces holding mouse1
 
 **weapontype**
 
