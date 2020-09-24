@@ -32,9 +32,13 @@ This command can only be used inside spawn.
 
 **sm_bwrr_debug**: Prints some debug information.
 
+Default Access Level: Root (z)
+
 **sm_bwrr_debug_spy**: Debugs spy teleport positions.
 
 _Usage_: sm_bwrr_debug_spy [index]
+
+Default Access Level: Root (z)
 
 **sm_bwrr_debug_engy**: Debugs engineer teleport positions.
 
