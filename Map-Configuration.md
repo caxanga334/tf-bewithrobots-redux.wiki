@@ -32,6 +32,14 @@ If no relay is available the plugin will trigger the 'game_round_win' entity man
 
 Giants robots might get stuck on some maps, specially converted maps ( like mvm_2fort ). Setting 'limited_size' to 1 will limit the robot size to prevent them from getting stuck.
 
+## SpyTeleport
+
+List of coordinates to teleport spy robots.
+
+## EngineerTeleport
+
+List of coordinates to teleport engineer robots.
+
 # Example
 
 ```
@@ -56,6 +64,28 @@ Giants robots might get stuck on some maps, specially converted maps ( like mvm_
 	"RobotScaling"
 	{
 		"limited_size" "0"
+	}
+	"SpyTeleport"
+	{
+		"1"
+		{
+			"origin" "-571 -2203 490"
+		}
+		"1"
+		{
+			"origin" "365 -2222 490"
+		}
+	}
+	"EngineerTeleport"
+	{
+		"1"
+		{
+			"origin" "422 1882 380"
+		}
+		"1"
+		{
+			"origin" "779 1397 682"
+		}
 	}
 }
 ```
