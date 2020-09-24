@@ -58,12 +58,6 @@ Default Value: 1
 
 Min: 0 - Max: 1
 
-* ~**sm_bwrr_smallmap**~
-
-~Restricts the size of human robots. Enable this if players are getting stuck in the ceiling of the map. This isn't needed for official maps and most community maps, some conversion maps like mvm_2fort needs this.~
-
-Removed in [9a67529](https://github.com/caxanga334/tf-bewithrobots-redux/commit/9a67529368971b4a5007f5c8fa18cc8a06430319)
-
 * **sm_bwrr_sentry_buster_delay**
 
 Delay in seconds between human sentry buster spawns.
