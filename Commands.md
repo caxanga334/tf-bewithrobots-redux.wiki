@@ -12,12 +12,6 @@ This command can only be used inside spawn.
 
 _Usage_: sm_robotinfo [class] [type: 0 - normal | 1 - giant] [variant]
 
-~~**sm_setrobot**: Sets your robot.~~
-
-_Usage_: ~~sm_setrobot [class] [type: 0 - normal | 1 - giant] [variant]~~
-
-_Notice:_ Removed in V0.1.10 ( [4bee816](https://github.com/caxanga334/tf-bewithrobots-redux/commit/4bee816ff3e15d6e9c625f7850f16b04b51457e1) )
-
 **sm_robotmenu**,**sm_rm**: Opens a menu to select a specific robot.
 
 This command has a usage cooldown set by the convar **sm_bwrr_force_delay**.
@@ -37,6 +31,14 @@ This command can only be used inside spawn.
 # Admin Commands
 
 **sm_bwrr_debug**: Prints some debug information.
+
+**sm_bwrr_debug_spy**: Debugs spy teleport positions.
+
+_Usage_: sm_bwrr_debug_spy [index]
+
+**sm_bwrr_debug_engy**: Debugs engineer teleport positions.
+
+_Usage_: sm_bwrr_debug_engy [index]
 
 Default Access Level: Root (z)
 
