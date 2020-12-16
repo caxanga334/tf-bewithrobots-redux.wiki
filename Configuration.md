@@ -118,8 +118,13 @@ Default Value: 1
 
 Min: 0 - Max: 1
 
+* **sm_bwrr_antispam**
 
-***
+Enable/Disable anti spam system on the join BLU command.
+
+Default Value: 1
+
+Min: 0 - Max: 1
 
 # Overrides
 
