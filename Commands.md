@@ -58,6 +58,12 @@ _Usage_: sm_bwrr_move [target] [team: 1 - Spectator, 2 - Red, 3 - Blue]
 
 Default Access Level: Ban (d)
 
+**sm_bwrr_add_cooldown**: Add join BLU cooldown to the specified target.
+
+_Usage_: sm_bwrr_add_cooldown [target] [time in seconds]
+
+Default Access Level: Ban (d)
+
 # Notes
 
 **Valid Classes**: scout,soldier,pyro,demoman,heavy,engineer,medic,sniper,spy
