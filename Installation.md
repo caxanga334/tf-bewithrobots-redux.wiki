@@ -20,3 +20,4 @@ Download [latest release](https://github.com/caxanga334/tf-bewithrobots-redux/re
 ## Optional Dependencies
 
 * [MvM Visible Max Players](https://forums.alliedmods.net/showpost.php?p=1819270): Allows you to set 10 visible max players on the server. **(Recommended)**
+* [SteamWorks](https://forums.alliedmods.net/showthread.php?t=229556): Overrides the 'game description' on the server browser to "Be With Robots Redux"
