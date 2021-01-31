@@ -52,6 +52,14 @@ _Usage_: sm_bwrr_forcebot [target] [class] [type: 0 normal | 1 giant] [variant i
 
 Default Access Level: Root (z)
 
+**sm_bwrr_forcebot**: Forces a specific boss on a player.
+
+_Usage_: sm_bwrr_forceboss [target] [boss profile]
+
+Boss profiles are located in **addons/sourcemod/configs/bwrr/bosses/**.
+
+Default Access Level: Root (z)
+
 **sm_bwrr_move**: Move players to a specific team.
 
 _Usage_: sm_bwrr_move [target] [team: 1 - Spectator, 2 - Red, 3 - Blue]
