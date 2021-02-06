@@ -4,7 +4,7 @@ Welcome to the be with robot redux wiki!
 
 * [Install Instructions](https://github.com/caxanga334/tf-bewithrobots-redux/wiki/Installation)
 * [Command List](https://github.com/caxanga334/tf-bewithrobots-redux/wiki/Commands)
-* [Convars](https://github.com/caxanga334/tf-bewithrobots-redux/wiki/Configuration)
+* [Configuration](https://github.com/caxanga334/tf-bewithrobots-redux/wiki/Configuration)
 
 ***
 
