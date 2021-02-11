@@ -120,7 +120,7 @@ Min: 0 - Max: 1
 
 * **sm_bwrr_antispam**
 
-Enable/Disable anti spam system on the join BLU command.
+Enable/Disable anti spam system (cooldown) on the join BLU command.
 
 Default Value: 1
 
