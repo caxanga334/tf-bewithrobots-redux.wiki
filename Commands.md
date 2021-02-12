@@ -58,6 +58,8 @@ _Usage_: sm_bwrr_forceboss [target] [boss profile]
 
 Boss profiles are located in **addons/sourcemod/configs/bwrr/bosses/**.
 
+Do **NOT** include the *.cfg* extension.
+
 Default Access Level: Root (z)
 
 **sm_bwrr_move**: Move players to a specific team.
