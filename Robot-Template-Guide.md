@@ -72,7 +72,7 @@ Cooldown in seconds for using sm_robotmenu again when spawning as this robot.
 
 **fullcritchance**
 
-Chance to spawn with full crits.
+Chance to spawn with always crits. Setting this to 100 is the same as adding the attribute _alwayscrits_.
 
 **robotattributes**
 
