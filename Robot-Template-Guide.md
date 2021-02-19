@@ -70,6 +70,10 @@ Minimum: 0.3 || Maximum: 2.0
 
 Cooldown in seconds for using sm_robotmenu again when spawning as this robot.
 
+**fullcritchance**
+
+Chance to spawn with full crits.
+
 **robotattributes**
 
 Special plugin attributes, must be separated by comma.
