@@ -1,6 +1,6 @@
 # Convars
 
-A config file called *plugin.bwrredux.cfg* will be auto generated.
+A config file called *plugin.bwrredux.cfg* will be auto generated in *cfg/sourcemod/*.
 
 * **sm_bwrr_minred**
 
