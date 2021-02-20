@@ -1,5 +1,7 @@
 # Convars
 
+A config file called *plugin.bwrredux.cfg* will be auto generated.
+
 * **sm_bwrr_minred**
 
 Defines the minimum amount of players that must be on the RED team in order to join BLU (robot) team. Players in unassigned or spectator teams are ignored.
