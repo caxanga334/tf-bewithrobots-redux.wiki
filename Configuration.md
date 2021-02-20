@@ -128,6 +128,14 @@ Default Value: 1
 
 Min: 0 - Max: 1
 
+* **sm_bwrr_wave666_fullcrit_chance**
+
+Chance to spawn with always crits on wave 666 missions.
+
+Default Value: 75
+
+Min: 0 - Max: 100
+
 # Overrides
 
 * **bwrr_joinblue**
