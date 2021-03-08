@@ -1,6 +1,8 @@
 Each map has its own config file. The plugin won't work without this file.
 
-These files are stored in **configs/bwrr/map**
+These files are stored in **configs/bwrr/map/'map name'.cfg**.
+
+You can add a **_server** suffix to config file to prevent your custom config being replaced on an update.
 
 # Available Settings
 
