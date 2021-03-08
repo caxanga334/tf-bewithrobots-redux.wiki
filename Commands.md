@@ -40,6 +40,12 @@ _Usage_: sm_bwrr_debug_spy [index]
 
 Default Access Level: Root (z)
 
+**sm_bwrr_debug_spytrace**: Debugs spy teleport LOS check.
+
+_Usage_: sm_bwrr_debug_spytrace
+
+Default Access Level: Root (z)
+
 **sm_bwrr_debug_engy**: Debugs engineer teleport positions.
 
 _Usage_: sm_bwrr_debug_engy [index]
