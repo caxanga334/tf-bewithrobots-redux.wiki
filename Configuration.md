@@ -136,6 +136,14 @@ Default Value: 75
 
 Min: 0 - Max: 100
 
+* **sm_bwrr_blu_spawnprotection_time**
+
+How many seconds of spawn protection human BLU players have.
+
+Default Value: 60
+
+Min: 60 - Max: 300
+
 # Overrides
 
 * **bwrr_joinblue**
