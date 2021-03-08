@@ -2,7 +2,9 @@ The boss system was added on version 0.1.11.
 
 # Configuration
 
-The config file must have the same name as the map and is located in **configs\bwrr\bosswaves**.
+The config file must have the same name as the map and is located in **configs\bwrr\bosswaves\'map name'.cfg**.
+
+You can add a **_server** suffix to config file to prevent your custom config being replaced on an update.
 
 Bosses have two configs: Default and mission specific.
 
