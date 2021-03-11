@@ -76,13 +76,15 @@ Default Value: 15
 
 Min: 5 - Max: 50
 
-* **sm_bwrr_blu_respawn_time**
+* **~sm_bwrr_blu_respawn_time~**
 
-Defines the **maximum** respawn time for human players on the BLU team.
+~Defines the **maximum** respawn time for human players on the BLU team.~
 
-Default Value: 15
+~Default Value: 15~
 
-Min: 5 - Max: 30
+~Min: 5 - Max: 30~
+
+**Deprecated**: This convar was removed in version *1.1.2*.
 
 * **sm_bwrr_force_delay**
 
