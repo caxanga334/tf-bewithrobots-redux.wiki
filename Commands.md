@@ -80,6 +80,18 @@ _Usage_: sm_bwrr_add_cooldown [target] [time in seconds]
 
 Default Access Level: Ban (d)
 
+**sm_bwrr_editor**: Opens the editor menu to add spy and engineers teleport points.
+
+_Usage_: sm_bwrr_editor
+
+Default Access Level: Root (z)
+
+**sm_bwrr_reload**: Reloads the map config file.
+
+_Usage_: sm_bwrr_reload
+
+Default Access Level: Root (z)
+
 # Notes
 
 **Valid Classes**: scout,soldier,pyro,demoman,heavy,engineer,medic,sniper,spy
