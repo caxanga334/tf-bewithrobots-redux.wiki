@@ -94,6 +94,8 @@ Valid attributes:
 
 Valid Weapons: `primaryweapon, secondaryweapon, meleeweapon, pda1weapon, pda2weapon, pda3weapon`
 
+*Notes*: The engineer's destruction PDA and toolbox and the spy disguise Kit are always given and doesn't need to be added to the config.
+
 ## Adding TF2 attributes to player and weapons
 
 Attributes can be added to both players and weapons. [Attribute list](https://wiki.teamfortress.com/wiki/List_of_item_attributes).
