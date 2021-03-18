@@ -24,6 +24,14 @@ The boss's per player health.
 
 The boss's per player health regeneration.
 
+* **gatebot**
+
+Is this boss a gatebot?
+
+1 - Yes
+
+0 - No
+
 ## Dynamic Health System
 
 Bosses have dynamic health and health regen based on the number of RED players.
@@ -66,6 +74,7 @@ Case 2: There are 4 players on RED.
 	"health_base" "9000"
 	"health_player" "8500"
 	"health_regen" "41"
+        "gatebot" "0"
 	"playerattributes"
 	{
 		"damage force reduction" "0.4"
