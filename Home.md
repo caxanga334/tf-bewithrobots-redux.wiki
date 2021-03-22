@@ -13,4 +13,5 @@ Welcome to the be with robot redux wiki!
 * [Boss System](https://github.com/caxanga334/tf-bewithrobots-redux/wiki/Boss-System)
 * [Boss Template](https://github.com/caxanga334/tf-bewithrobots-redux/wiki/Boss-Template)
 * [Robot Template](https://github.com/caxanga334/tf-bewithrobots-redux/wiki/Robot-Template-Guide)
+* [Sentry Buster Template](https://github.com/caxanga334/tf-bewithrobots-redux/wiki/Sentry-Buster-Template)
 * [Map Configuration](https://github.com/caxanga334/tf-bewithrobots-redux/wiki/Map-Configuration)
