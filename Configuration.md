@@ -146,6 +146,14 @@ Default Value: 60
 
 Min: 60 - Max: 300
 
+* **sm_bwrr_fix_spawnroom_holes**
+
+Should the plugin create additional func_respawnroom to fix holes?
+
+Default Value: 1
+
+Min: 0 - Max: 1
+
 # Overrides
 
 * **bwrr_joinblue**
