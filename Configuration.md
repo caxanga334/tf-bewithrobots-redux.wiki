@@ -154,6 +154,10 @@ Default Value: 1
 
 Min: 0 - Max: 1
 
+* **sm_bwrr_sentry_buster_profiles**
+
+List of sentry buster profiles to be used separated by comma.
+
 # Overrides
 
 * **bwrr_joinblue**
