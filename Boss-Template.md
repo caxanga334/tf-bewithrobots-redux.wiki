@@ -32,6 +32,11 @@ Is this boss a gatebot?
 
 0 - No
 
+
+* **currency**
+
+How much currency should the player drop on death. Set to '0' to disable.
+
 ## Dynamic Health System
 
 Bosses have dynamic health and health regen based on the number of RED players.
