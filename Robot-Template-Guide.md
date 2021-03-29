@@ -74,6 +74,10 @@ Cooldown in seconds for using sm_robotmenu again when spawning as this robot.
 
 Chance to spawn with always crits. Setting this to 100 is the same as adding the attribute _alwayscrits_.
 
+**currency**
+
+How much currency should the player drop on death. Set to '0' to disable.
+
 **robotattributes**
 
 Special plugin attributes, must be separated by comma.
