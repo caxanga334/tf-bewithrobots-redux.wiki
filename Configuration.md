@@ -158,6 +158,14 @@ Min: 0 - Max: 1
 
 List of sentry buster profiles to be used separated by comma.
 
+* **sm_bwrr_spawn_currency**
+
+Should the plugin spawn currency when human BLU players are killed?
+
+Default Value: 1
+
+Min: 0 - Max: 1
+
 # Overrides
 
 * **bwrr_joinblue**
