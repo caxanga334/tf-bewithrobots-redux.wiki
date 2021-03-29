@@ -93,8 +93,8 @@ Valid attributes:
 * noteleexit - Prevents engineers from building teleporters.
 * holdfirefullreload - Blocks attack until weapon is fully loaded.
 * alwaysfire - Always fire weapons, forces holding mouse1
-* igniteonhit - Ignite players when hit.
-* stunonhit - Stun players when hit.
+* igniteonhit - Ignite players on hit.
+* stunonhit - Stun players on hit.
 * bulletimmune - Applies Bullet Immune condition to the player.
 * blastimmune - Applies Blast Immune condition to the player.
 * fireimmune - Applies Fire Immune condition to the player.
