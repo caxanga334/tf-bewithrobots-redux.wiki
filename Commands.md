@@ -92,6 +92,24 @@ _Usage_: sm_bwrr_reload
 
 Default Access Level: Root (z)
 
+**sm_bwrr_show_teleport_positions**: Shows teleport positions near your.
+
+_Usage_: sm_bwrr_show_teleport_positions
+
+Default Access Level: Root (z)
+
+**sm_bwrr_show_spawn_points**: Shows spawn points near your.
+
+_Usage_: sm_bwrr_show_spawn_points
+
+Default Access Level: Root (z)
+
+**sm_bwrr_tracehull**: Tests for collision in your current position.
+
+_Usage_: sm_bwrr_tracehull
+
+Default Access Level: Root (z)
+
 # Notes
 
 **Valid Classes**: scout,soldier,pyro,demoman,heavy,engineer,medic,sniper,spy
