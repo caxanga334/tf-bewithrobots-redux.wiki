@@ -4,6 +4,8 @@ These files are stored in **configs/bwrr/map/'map name'.cfg**.
 
 You can add a **_server** suffix to config file to prevent your custom config being replaced on an update.
 
+Hint: The command **sm_bwrr_editor** allows to easily add new spy and engineer teleport points.
+
 # Available Settings
 
 ## SpawnPoints
