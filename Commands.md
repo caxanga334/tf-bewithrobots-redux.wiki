@@ -10,7 +10,7 @@ This command can only be used inside spawn.
 
 **sm_robotinfo**: Prints information about a specific robot.
 
-_Usage_: sm_robotinfo [class] [type: 0 - normal | 1 - giant] [variant]
+_Usage_: sm_robotinfo <class> <type: 0 - normal | 1 - giant> <variant>
 
 **sm_robotmenu**,**sm_rm**: Opens a menu to select a specific robot.
 
@@ -36,7 +36,7 @@ Default Access Level: Root (z)
 
 **sm_bwrr_debug_spy**: Debugs spy teleport positions.
 
-_Usage_: sm_bwrr_debug_spy [index]
+_Usage_: sm_bwrr_debug_spy <index>
 
 Default Access Level: Root (z)
 
@@ -48,19 +48,19 @@ Default Access Level: Root (z)
 
 **sm_bwrr_debug_engy**: Debugs engineer teleport positions.
 
-_Usage_: sm_bwrr_debug_engy [index]
+_Usage_: sm_bwrr_debug_engy <index>
 
 Default Access Level: Root (z)
 
 **sm_bwrr_forcebot**: Forces a specific robot on a player.
 
-_Usage_: sm_bwrr_forcebot [target] [class] [type: 0 normal | 1 giant] [variant id]
+_Usage_: sm_bwrr_forcebot <target> <class> <type: 0 normal | 1 giant> <variant id>
 
 Default Access Level: Root (z)
 
 **sm_bwrr_forcebot**: Forces a specific boss on a player.
 
-_Usage_: sm_bwrr_forceboss [target] [boss profile]
+_Usage_: sm_bwrr_forceboss <target> <boss profile>
 
 Boss profiles are located in **addons/sourcemod/configs/bwrr/bosses/**.
 
@@ -70,13 +70,13 @@ Default Access Level: Root (z)
 
 **sm_bwrr_move**: Move players to a specific team.
 
-_Usage_: sm_bwrr_move [target] [team: 1 - Spectator, 2 - Red, 3 - Blue]
+_Usage_: sm_bwrr_move <target> <team: 1 - Spectator, 2 - Red, 3 - Blue>
 
 Default Access Level: Ban (d)
 
 **sm_bwrr_add_cooldown**: Add join BLU cooldown to the specified target.
 
-_Usage_: sm_bwrr_add_cooldown [target] [time in seconds]
+_Usage_: sm_bwrr_add_cooldown <target> <time in seconds>
 
 Default Access Level: Ban (d)
 
@@ -100,7 +100,7 @@ Default Access Level: Root (z)
 
 **sm_bwrr_show_spawn_points**: Shows spawn points near your.
 
-_Usage_: sm_bwrr_show_spawn_points
+_Usage_: sm_bwrr_show_spawn_points [spawn name]
 
 Default Access Level: Root (z)
 
