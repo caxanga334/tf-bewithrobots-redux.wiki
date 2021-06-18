@@ -99,7 +99,7 @@ Valid attributes:
 * blastimmune - Applies Blast Immune condition to the player.
 * fireimmune - Applies Fire Immune condition to the player.
 * bonknerf - Removes the Bonk Atomic Punch effect when the player is deploying the bomb.
-* randomrazorback - 50% chance to spawn with a razorback.
+* ~~randomrazorback - 50% chance to spawn with a razorback.~~ - Deprecated in 1.1.7
 * destroybuildings - Destroy engineer's buildings on death.
 
 **weapontype**
