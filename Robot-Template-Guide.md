@@ -105,6 +105,8 @@ Valid attributes:
 
 **Deprecated Attributes**
 
+Attributes listed here were removed from the plugin.
+
 | Name | Description | Version |
 | --- | --- | --- |
 | randomrazorback | 50% chance to spawn with a razorback | 1.1.7 |
