@@ -83,24 +83,31 @@ How much currency should the player drop on death. Set to '0' to disable.
 Special plugin attributes, must be separated by comma.
 
 Valid attributes:
-* alwayscrits - All attacks are critical hits
-* fullcharge - Spawns with full charge (soldier banner, medic ubercharge)
-* infinitecloak - Spies never run out of cloak.
-* autodisguise - Spies will be automatically disguised as a random RED player.
-* alwaysminicrits - All attacks are mini crits.
-* teleporttohint - Engineers will spawn by teleporting into a sentry nest location.
-* nobomb - Prevents picking up the bomb.
-* noteleexit - Prevents engineers from building teleporters.
-* holdfirefullreload - Blocks attack until weapon is fully loaded.
-* alwaysfire - Always fire weapons, forces holding mouse1
-* igniteonhit - Ignite players on hit.
-* stunonhit - Stun players on hit.
-* bulletimmune - Applies Bullet Immune condition to the player.
-* blastimmune - Applies Blast Immune condition to the player.
-* fireimmune - Applies Fire Immune condition to the player.
-* bonknerf - Removes the Bonk Atomic Punch effect when the player is deploying the bomb.
-* ~~randomrazorback - 50% chance to spawn with a razorback.~~ - Deprecated in 1.1.7
-* destroybuildings - Destroy engineer's buildings on death.
+| Name | Description |
+| --- | --- |
+| alwayscrits | All attacks are critical hits |
+| fullcharge | Spawns with full charge (soldier banner, medic ubercharge) |
+| infinitecloak | Spies never run out of cloak |
+| autodisguise | Spies will be automatically disguised as a random RED player |
+| alwaysminicrits | All attacks are mini crits |
+| teleporttohint | Engineers will spawn by teleporting into a sentry nest location |
+| nobomb | Prevents picking up the bomb |
+| noteleexit | Prevents engineers from building teleporters |
+| holdfirefullreload | Blocks attack until weapon is fully loaded |
+| alwaysfire | Always fire weapons, forces holding mouse1 |
+| igniteonhit | Ignite players on hit |
+| stunonhit | Stun players on hit |
+| bulletimmune | Applies Bullet Immune condition to the player |
+| blastimmune | Applies Blast Immune condition to the player |
+| fireimmune | Applies Fire Immune condition to the player |
+| bonknerf | Removes the Bonk Atomic Punch effect when the player is deploying the bomb |
+| destroybuildings | Destroy engineer's buildings on death |
+
+**Deprecated Attributes**
+
+| Name | Description | Version |
+| --- | --- | --- |
+| randomrazorback | 50% chance to spawn with a razorback | 1.1.7 |
 
 **weapontype**
 
