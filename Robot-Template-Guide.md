@@ -155,3 +155,5 @@ Example:
 **index** is the item definition index of that weapon.
 
 You can find a list of weapon classname and index [here](https://wiki.alliedmods.net/Team_Fortress_2_Item_Definition_Indexes).
+
+**spawnchance** is the chance for this weapon to spawn. 100 means always spawn (default).
