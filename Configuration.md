@@ -32,5 +32,5 @@ A config file called *plugin.bwrredux.cfg* will be auto generated in *cfg/source
 | bwrr_boss | Allow spawning as a boss robot | Public |
 | bwrr_gatebot | Allow spawning as a gatebot | Public |
 | bwrr_joinblue | Allow joining BLU team | Public |
-| bwrr_ownloadout | Allow using `own loadout` robots | Public |
+| bwrr_ownloadout | Allow using *own loadout* robots | Public |
 | bwrr_sentrybuster | Allow spawning as a sentry buster | Public |
