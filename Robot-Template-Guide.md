@@ -38,51 +38,20 @@ The config file format is:
 
 ## Parameters
 
-**class**
+| name | description | Choices |
+| --- | --- | --- |
+| class | The robot class | scout, sniper, soldier, demoman, medic, heavy, pyro, spy, engineer |
+| name | The robot display name. Show to players on the robot menu and chat. | N/a |
+| description | A text printed to the player's chat when they spawn as this robot | N/a |
+| type | The robot type (not used by giants) | 0 - Normal, 1 - Small, 2 - Big |
+| scale | Overrides the robot size scale | Values between 0.3 and 2.0 |
+| cooldown | Cooldown for using robotmenu again when choosing this robot | N/a |
+| fullcritchance | Chance to spawn with 100% crits | Values between 0 and 100 |
+| currency | How much money this robot drops when killed | Any positive number or 0 |
+| playerattributes | List of TF2 attributes to be added | N/a |
+| robotattributes | List of special plugin attributes to be applied on this robot | See Valid attributes table |
 
-`scout, sniper, soldier, demoman, medic, heavy, pyro, spy, engineer`
-
-**name**
-
-The robot display name, displayed on the robot menu and on chat when players spawns.
-
-**description**
-
-The robot description, printed to chat when players spawns.
-
-**type**
-
-Type is not used by giants.
-
-```
-0 - Normal
-1 - Small
-2 - Big
-```
-
-**scale**
-
-Overrides the robot size scale. If scale is not set, the robot will use the default scale of it's type.
-
-Minimum: 0.3 || Maximum: 2.0
-
-**cooldown**
-
-Cooldown in seconds for using sm_robotmenu again when spawning as this robot.
-
-**fullcritchance**
-
-Chance to spawn with always crits. Setting this to 100 is the same as adding the attribute _alwayscrits_.
-
-**currency**
-
-How much currency should the player drop on death. Set to '0' to disable.
-
-**robotattributes**
-
-Special plugin attributes, must be separated by comma.
-
-Valid attributes:
+Valid attributes table:
 | Name | Description |
 | --- | --- |
 | alwayscrits | All attacks are critical hits |
@@ -111,11 +80,17 @@ Attributes listed here were removed from the plugin.
 | --- | --- | --- |
 | randomrazorback | 50% chance to spawn with a razorback | 1.1.7 |
 
+## Adding weapons
+
 **weapontype**
 
 Valid Weapons: `primaryweapon, secondaryweapon, meleeweapon, pda1weapon, pda2weapon, pda3weapon`
 
-*Notes*: The engineer's destruction PDA and toolbox and the spy disguise Kit are always given and doesn't need to be added to the config.
+*Notes*: 
+
+* The engineer's destruction PDA and toolbox and the spy disguise Kit are always given and doesn't need to be added to the config.
+
+* You can add weapons to any slots, even cosmetics items. You however cannot use two slots simultaneously.
 
 ## Adding TF2 attributes to player and weapons
 
