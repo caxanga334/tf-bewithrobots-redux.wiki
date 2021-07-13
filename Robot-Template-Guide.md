@@ -45,6 +45,7 @@ The config file format is:
 | description | A text printed to the player's chat when they spawn as this robot | N/a |
 | type | The robot type (not used by giants) | 0 - Normal, 1 - Small, 2 - Big |
 | scale | Overrides the robot size scale | Values between 0.3 and 2.0 |
+| health | Overrides the robot health | Any positive number |
 | cooldown | Cooldown for using robotmenu again when choosing this robot | N/a |
 | fullcritchance | Chance to spawn with 100% crits | Values between 0 and 100 |
 | currency | How much money this robot drops when killed | Any positive number or 0 |
