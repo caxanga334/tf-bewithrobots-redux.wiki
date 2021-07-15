@@ -70,26 +70,19 @@ If a mission specific config can not be found, the **default** section will be u
 
 ## Settings
 
-* **health_cap**
+| name | description |
+| --- | --- |
+| health_cap | Limits the boss health to this value |
+| minred_nocap | If the number of RED players is equal or greater than the value set here, the health_cap setting is bypassed |
+| minred | If the number of RED players is equal or greater than the value set here, bosses are allowed to spawn |
+| delay | How many seconds to wait after wave start to spawn a boss |
+| respawn_delay | How many seconds to wait after boss death to spawn another. Set to 0 to only spawn one boss |
+| bosses | List of comma separated bosses to spawn. The name must be the same as the file name of the boss template ( located in **configs\bwrr\bosses** ) |
+| forced_normal | List of normal robots classes forced to be available |
+| forced_giant | List of giant robots classes forced to be available |
 
-Limits the boss health to this value.
+## Notes:
 
-* **minred_nocap**
+Valid classes for forced_normal and forced_giant:
 
-If the number of RED players is equal or greater than the value set here, the health_cap setting is bypassed.
-
-* **minred**
-
-If the number of RED players is equal or greater than the value set here, bosses are allowed to spawn.
-
-* **delay**
-
-How many seconds to wait after wave start to spawn a boss.
-
-* **respawn_delay**
-
-How many seconds to wait after boss death to spawn another. Set to 0 to only spawn one boss.
-
-* **bosses**
-
-List of comma separated bosses to spawn. The name must be the same as the file name of the boss template ( located in **configs\bwrr\bosses** ).
+`scout,soldier,pyro,demoman,heavy,engineer,medic,sniper,spy`
