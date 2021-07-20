@@ -10,7 +10,7 @@ This plugin requires SourceMod 1.10 or better.
 ## Step 2: Plugin
 
 1. Download and install [TF2Items](https://forums.alliedmods.net/showthread.php?p=1050170)
-2. Download and install [TF2Attributes](https://github.com/nosoop/tf2attributes)
+2. Download and install [TF2Attributes](https://github.com/nosoop/tf2attributes) (Version 1.7.0-pre.1 or better required)
 3. Download and install [TF2Wearables](https://github.com/nosoop/sourcemod-tf2wearables)
 4. Download and install [DHooks with dynamic detour](https://github.com/peace-maker/DHooks2/releases)
 5. Download and install Be With Robots Redux
