@@ -140,5 +140,6 @@ Example:
 | classname | The weapon entity's classname | N/a |
 | index | The item definition index | N/a |
 | spawnchance | The chance to spawn with this weapon | A number between 0 and 100 |
+| attributes | List of TF2 attributes to be applied on this weapon | N/a |
 
 Weapon indexes and classnames can be found on items_game.txt
