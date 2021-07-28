@@ -135,10 +135,10 @@ Example:
 
 ## Weapons
 
-**classname** is the weapon entity's classname
+| Name | Description | Value |
+| --- | --- | --- |
+| classname | The weapon entity's classname | N/a |
+| index | The item definition index | N/a |
+| spawnchance | The chance to spawn with this weapon | A number between 0 and 100 |
 
-**index** is the item definition index of that weapon.
-
-You can find a list of weapon classname and index [here](https://wiki.alliedmods.net/Team_Fortress_2_Item_Definition_Indexes).
-
-**spawnchance** is the chance for this weapon to spawn. 100 means always spawn (default).
+Weapon indexes and classnames can be found on items_game.txt
