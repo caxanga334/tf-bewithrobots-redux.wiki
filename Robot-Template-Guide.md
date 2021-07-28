@@ -135,7 +135,7 @@ Example:
 
 ## Weapons
 
-| Name | Description | Value |
+| Name | Description | Choices |
 | --- | --- | --- |
 | classname | The weapon entity's classname | N/a |
 | index | The item definition index | N/a |
