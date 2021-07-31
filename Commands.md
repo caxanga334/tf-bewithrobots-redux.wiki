@@ -64,3 +64,9 @@
 | Spectator | 1 |
 | RED | 2 |
 | BLU | 3 |
+
+## Parameters
+
+| Type | Required |
+| \<param\> | Yes |
+| [param] | No | 
