@@ -68,5 +68,6 @@
 ## Parameters
 
 | Type | Required |
+| --- | --- |
 | \<param\> | Yes |
 | [param] | No | 
