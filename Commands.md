@@ -60,6 +60,7 @@
 ## Team ID
 
 | Team Name | ID |
+| --- | --- |
 | Spectator | 1 |
 | RED | 2 |
 | BLU | 3 |
