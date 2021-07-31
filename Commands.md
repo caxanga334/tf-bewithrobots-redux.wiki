@@ -9,7 +9,7 @@
 | sm_bewithrobots | N/a | Joins the BLU team | Public |
 | sm_rc | N/a | Changes your current robot to a randomly chosen one | Public |
 | sm_robotclass | N/a | Changes your current robot to a randomly chosen one | Public |
-| sm_robotinfo | class robot type ID | Shows information about a specific robot | Public |
+| sm_robotinfo | \<class\> robot type ID | Shows information about a specific robot | Public |
 | sm_rm | N/a | Opens a menu to select a specific robot variant | Public |
 | sm_robotmenu | N/a | Opens a menu to select a specific robot variant | Public |
 | sm_bwrr_players | N/a | Shows a list of players and their teams | Public |
