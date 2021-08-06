@@ -32,3 +32,9 @@ Chat Processor is recommended over AllChat.
 **Question**: Robots don't have cosmetics items and demoman's shields (also snipers don't have the razorback).
 
 **Answer**: Your TF2Wearables API gamedata is outdated.
+
+---
+
+**Question**: I'm getting this error: `tf_bwr_redux.smx ([TF2] Be With Robots Redux): Native "TF2Attrib_SetFromStringValue" was not found`
+
+**Answer**: Your TF2Attributes plugin is outdated. You need the version 1.7.0 or better.
