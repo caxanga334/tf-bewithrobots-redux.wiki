@@ -23,4 +23,5 @@ Download [latest release](https://github.com/caxanga334/tf-bewithrobots-redux/re
 * [MvM Visible Max Players](https://forums.alliedmods.net/showpost.php?p=1819270): Allows you to set 10 visible max players on the server. **(Recommended)**
 * [SteamWorks](https://forums.alliedmods.net/showthread.php?t=229556): Overrides the 'game description' on the server browser to "Be With Robots Redux"
 * [All Chat](https://forums.alliedmods.net/showthread.php?p=1593727): Allow players on BLU team to chat with players on RED team. (Text chat not voice chat).
+* [Chat Processor](https://forums.alliedmods.net/showthread.php?t=286913): Allow players on BLU team to chat with players on RED team. (Text chat not voice chat). **Recommended over All Chat**
 * [Stripper:Source](http://www.bailopan.net/stripper/snapshots/1.2/): Fixes compatibility issues with some community maps.
