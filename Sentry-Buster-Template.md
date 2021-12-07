@@ -12,11 +12,11 @@ The sentry buster's health.
 
 * **scale**
 
+The sentry buster's scale.
+
 * **explosion_radius**
 
 The sentry buster's explosion radius.
-
-The sentry buster's scale.
 
 * **robotattributes**
 
