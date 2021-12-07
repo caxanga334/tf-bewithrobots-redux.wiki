@@ -12,6 +12,10 @@ The sentry buster's health.
 
 * **scale**
 
+* **explosion_radius**
+
+The sentry buster's explosion radius.
+
 The sentry buster's scale.
 
 * **robotattributes**
@@ -30,6 +34,7 @@ List of TF2 attributes to be added to the player.
 	"name" "Sentry Buster"
 	"health" "2500"
 	"scale" "1.75"
+        "explosion_radius" "300.0"
 	"robotattributes" "nobomb"
 	"playerattributes"
 	{
