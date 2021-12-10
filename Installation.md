@@ -18,6 +18,8 @@ This plugin requires SourceMod 1.10 or better.
 
 Download [latest release](https://github.com/caxanga334/tf-bewithrobots-redux/releases/latest) or [latest development version](https://github.com/caxanga334/tf-bewithrobots-redux/archive/master.zip)
 
+You can also download the latest development version via the [automated builds](https://github.com/caxanga334/tf-bewithrobots-redux/actions).
+
 ## Optional Dependencies
 
 * [MvM Visible Max Players](https://forums.alliedmods.net/showpost.php?p=1819270): Allows you to set 10 visible max players on the server. **(Recommended)**
