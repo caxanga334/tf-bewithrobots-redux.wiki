@@ -5,7 +5,7 @@
 1. Get the latest stable [sourcemod](https://www.sourcemod.net/downloads.php?branch=stable)
 2. Get the latest stable [metamod](https://www.metamodsource.net/downloads.php?branch=stable)
 
-This plugin requires SourceMod 1.10 or better.
+This plugin requires SourceMod 1.11 or better.
 
 ## Step 2: Plugin
 
