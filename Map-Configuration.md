@@ -19,7 +19,7 @@ You can get the name for spawnpoints by decompiling the map or using an entity l
 
 ## HatchTrigger
 
-As of 4a4f2c5e4d666dacff3ffccf6048d806a90378d8 this entry is deprecated.
+As of [4a4f2c5e4d666dacff3ffccf6048d806a90378d8](https://github.com/caxanga334/tf-bewithrobots-redux/commit/4a4f2c5e4d666dacff3ffccf6048d806a90378d8) this entry is deprecated.
 
 ## Gatebot
 
