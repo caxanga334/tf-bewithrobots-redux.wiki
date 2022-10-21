@@ -19,12 +19,7 @@ You can get the name for spawnpoints by decompiling the map or using an entity l
 
 ## HatchTrigger
 
-* tank_relay - The name of the logic_relay entity used to trigger the tank explosion.
-* cap_relay - The name of the logic_relay entity used to trigger the hatch explosion.
-
-**IMPORTANT!** These relays are used when a human players deploys the bomb. The 'tank_relay' must trigger the 'game_round_win' entity. It's generally called 'boss_deploy_relay' on valve maps.
-
-If no relay is available the plugin will trigger the 'game_round_win' entity manually. This has one problem, the bomb hatch itself won't explore. This is when 'cap_relay' is used. 'cap_relay' must be a logic_relay that triggers the hatch explosion but does not trigger the 'game_round_win' entity. To get these you can decompile the map or use an entity lump editor.
+As of 4a4f2c5e4d666dacff3ffccf6048d806a90378d8 this entry is deprecated.
 
 ## Gatebot
 
