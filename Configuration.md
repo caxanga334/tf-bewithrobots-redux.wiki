@@ -5,6 +5,7 @@ A config file called *plugin.bwrredux.cfg* will be auto generated in *cfg/source
 | Name | Description | Default Value | Min Value | Max Value |
 | --- | --- | --- | --- | --- |
 | sm_bwrr_antispam | Enables the join BLU cooldown system | 1 | 0 | 1 |
+| sm_bwrr_joinblue_cooldown_time | Sets the cooldown for joining BLU team again when a wave is lost | 60 | 15 | 900 |
 | sm_bwrr_autoteambalance | Enables the auto team balance system | 1 | 0 | 1 |
 | sm_bwrr_blu_spawnprotection_time | How many seconds of spawn protection human BLU players have | 60 | 60 | 300 |
 | sm_bwrr_botgiant_file | The file name to load giant robots template from | robots_giant.cfg | N/a | N/a |
@@ -24,6 +25,7 @@ A config file called *plugin.bwrredux.cfg* will be auto generated in *cfg/source
 | sm_bwrr_sentry_buster_profiles | List of comma separated sentry buster profiles to load | valve | N/a | N/a |
 | sm_bwrr_spawn_currency | Should human BLU players drop currency when killed | 1 | 0 | 1 |
 | sm_bwrr_wave666_fullcrit_chance | Chance for robots spawn with 100% crits on wave 666 | 75 | 0 | 100 |
+| sm_bwrr_cosmetics_restriction_mode | Selects the cosmetic items restriction mode. | 0 | 0 | 2 |
 
 # Overrides
 
