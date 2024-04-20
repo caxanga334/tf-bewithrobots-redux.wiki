@@ -10,7 +10,7 @@ This plugin requires SourceMod 1.11 or better.
 ## Step 2: Plugin
 
 1. Download and install [TF2Items](https://forums.alliedmods.net/showthread.php?p=1050170)
-2. Download and install [TF2Attributes](https://github.com/nosoop/tf2attributes/releases/latest)
+2. Download and install [TF2Attributes](https://github.com/FlaminSarge/tf2attributes/releases/latest)
 3. Download and install [TF2Utils](https://github.com/nosoop/SM-TFUtils/releases/latest)
 5. Download and install Be With Robots Redux.
 
