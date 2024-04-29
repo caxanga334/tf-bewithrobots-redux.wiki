@@ -26,6 +26,8 @@ A config file called *plugin.bwrredux.cfg* will be auto generated in *cfg/source
 | sm_bwrr_spawn_currency | Should human BLU players drop currency when killed | 1 | 0 | 1 |
 | sm_bwrr_wave666_fullcrit_chance | Chance for robots spawn with 100% crits on wave 666 | 75 | 0 | 100 |
 | sm_bwrr_cosmetics_restriction_mode | Selects the cosmetic items restriction mode. | 0 | 0 | 2 |
+| sm_bwrr_spy_teleport_cloak_time | How long should the cloak effect given to spies on teleport last. | 3.0 | 0.0 | 60.0 |
+| sm_bwrr_spy_teleport_cloak_cond | Which condition should be aplied to the spy on spawn? 0 = Cloak effect 1 = Halloween Cloak Spell | 1 | 0 | 1 |
 
 # Overrides
 
